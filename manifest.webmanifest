@@ -1,0 +1,19 @@
+{
+  "name": "Cyber-Forge: Rogue Core",
+  "short_name": "Cyber-Forge",
+  "description": "A minimalist action roguelike. Survive thirty sectors across ten zones.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0d10",
+  "theme_color": "#0b0d10",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./cyber-forge-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
